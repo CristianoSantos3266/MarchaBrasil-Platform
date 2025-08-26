@@ -1,0 +1,39 @@
+# Ignore large files and temporary directories
+node_modules/
+.next/
+*.tar.gz
+*.zip
+deployment-package/
+full-deployment/
+static/
+.env
+.env.local
+
+# Deployment logs
+logs/*.log
+*.log
+
+# PM2 logs
+.pm2/
+*.log
+.vercel/
+# Additional large files to ignore
+*.tar.gz
+*.zip
+deployment-package/
+full-deployment/
+static/
+complete-*.tar.gz
+marcha*.tar.gz
+*-deployment.tar.gz
+*-fix.tar.gz
+.env
+.env.* 
+!.env.example
+node_modules/
+.next/
+*.log
+*.tar.gz
+*.sql
+deployment-package/
+full-deployment/
